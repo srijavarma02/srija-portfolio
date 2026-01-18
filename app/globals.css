@@ -1,0 +1,183 @@
+html {
+  scroll-behavior: smooth;
+}
+a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a:hover {
+  opacity: 0.7;
+}
+
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+
+
+
+
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.float1 {
+  animation: float 6s ease-in-out infinite;
+}
+
+.float2 {
+  animation: float 7s ease-in-out infinite;
+}
+
+.float3 {
+  animation: float 5s ease-in-out infinite;
+}
+
+.float4 {
+  animation: float 8s ease-in-out infinite;
+}
+/* Glow hover effect */
+.glow {
+  transition: all 0.3s ease;
+}
+
+.glow:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.25);
+}
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+body {
+  background: linear-gradient(
+    -45deg,
+    #0f2027,
+    #203a43,
+    #2c5364,
+    #1c1c3c
+  );
+  background-size: 400% 400%;
+  animation: gradientMove 15s ease infinite;
+  color: white;
+}
+@keyframes floatGlow {
+  0% {
+    transform: translateY(0px);
+    box-shadow: 0 0 15px rgba(0,255,255,0.3);
+  }
+  50% {
+    transform: translateY(-6px);
+    box-shadow: 0 0 30px rgba(255,0,255,0.5);
+  }
+  100% {
+    transform: translateY(0px);
+    box-shadow: 0 0 15px rgba(0,255,255,0.3);
+  }
+}
+
+.card-animate {
+  animation: floatGlow 4s ease-in-out infinite;
+}
+@keyframes textGlow {
+  0% { background-position: 0%; }
+  100% { background-position: 200%; }
+}
+
+.gradient-text {
+  background: linear-gradient(
+    90deg,
+    #00f6ff,
+    #ff00ff,
+    #00ff9d
+  );
+  background-size: 200%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: textGlow 4s linear infinite;
+}
+/* Gradient animated card */
+.gradient-card {
+  padding: 24px;
+  border-radius: 18px;
+  color: #fff;
+  background: linear-gradient(
+    135deg,
+    #ff00cc,
+    #3333ff,
+    #00ffee
+  );
+  background-size: 300% 300%;
+  animation: gradientFlow 6s ease infinite;
+  box-shadow: 0 0 30px rgba(0,255,255,0.35);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gradient-card:hover {
+  transform: translateY(-8px) scale(1.04);
+  box-shadow: 0 0 45px rgba(255,0,204,0.6);
+}
+
+@keyframes gradientFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
